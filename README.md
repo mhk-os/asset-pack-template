@@ -1,6 +1,14 @@
-# asset-pack-template
+<p align="center">
+  <img src="icon.png" width="128" alt="">
+</p>
 
-Template for asset packs of Moorhuhn Kart: Open Source Edition. Set the id, title, description and author in pack.json, replace icon.png and put your files into Assets/ at the same paths as the game's files, for example Assets/mhk2/Music/mhk2_title.ogg. Every push to main publishes the pack as a GitHub release, and the game installs it from the repository link.
+<h1 align="center">Asset pack template</h1>
+
+<p align="center">
+  The starting point for asset packs for <a href="https://github.com/mhk-os/mhk-os">Moorhuhn Kart: Open Source</a>.
+</p>
+
+Follow [Your first asset pack](https://mhk-os.github.io/mhk-os/asset-packs/first-pack.html) to use it. Every push to `main` publishes the pack as a release.
 
 ## License
 
