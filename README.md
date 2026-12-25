@@ -8,7 +8,7 @@
   The starting point for asset packs for <a href="https://github.com/mhk-os/mhk-os">Moorhuhn Kart: Open Source</a>.
 </p>
 
-Follow [Your first asset pack](https://mhk-os.github.io/mhk-os/asset-packs/first-pack.html) to use it. Every push to `main` publishes the pack as a release.
+Follow [Your first asset pack](https://mhk-os.github.io/mhk-os/asset-packs/first-pack.html) to use it. `pack.json` holds the name of the pack, and the files in `Assets` replace those of the game. Every push to `main` publishes the pack as a release.
 
 ## License
 
